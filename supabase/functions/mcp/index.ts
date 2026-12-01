@@ -1,6 +1,6 @@
-import { Hono } from "npm:hono@4";
-import { McpServer, StreamableHttpTransport } from "npm:mcp-lite"; // 锁定具体版本
-import { z } from "npm:zod@4";
+import { Hono } from "npm:hono@4.13.17";
+import { McpServer, StreamableHttpTransport } from "npm:mcp-lite@0.10.0";
+import { z } from "npm:zod@4.6.7";
 import { ISSUER, verifyBearer, type Caller } from "../_shared/auth.ts";
 
 const FN_URL = `${Deno.env.get("SUPABASE_URL")}/functions/v1/mcp`;
